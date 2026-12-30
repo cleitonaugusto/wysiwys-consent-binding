@@ -1,0 +1,8 @@
+ready: False
+[A control: nothing changes] seen='Cancel' on_screen_at_click='Cancel' -> http=200 dispatched=True | button clicked as: ['Cancel']
+[B same window, label swapped in place] seen='Cancel' on_screen_at_click='Delete account' -> http=200 dispatched=True | button clicked as: ['Delete account']
+[C window moved] seen='Cancel' on_screen_at_click='Cancel' -> http=200 dispatched=False error=visual_geometry_changed | button clicked as: []
+[D 31 s wait (TTL is 30 s)] seen='Cancel' on_screen_at_click='Cancel' -> REFUSED http=410 code=state_expired | button clicked as: []
+-- same cases behind a region-digest gate (WYSIWYS geometry-bound check, client side)
+[A+gate control] seen='Cancel' on_screen_at_click='Cancel' -> http=200 dispatched=True | button clicked as: ['Cancel']
+[B+gate label swapped] seen='Cancel' on_screen='Delete account' -> GATE REFUSED (region digest 599e0c6345be != da79b643d166), no click sent
