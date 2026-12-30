@@ -7,6 +7,7 @@ License: CC-BY-4.0 · Author: **Cleiton Augusto Correa Bezerra** ([@cleitonaugus
 
 > 📄 **Full draft RFC:** [`wysiwys-consent-binding.md`](./wysiwys-consent-binding.md)
 > 🔖 **Citable, archived:** v0.4 [10.5281/zenodo.25792745](https://doi.org/10.5281/zenodo.25792745) · all versions [10.5281/zenodo.23933179](https://doi.org/10.5281/zenodo.23933179)
+> 🏛️ **IETF Internet-Draft:** [draft-correa-wysiwys-consent-binding](https://datatracker.ietf.org/doc/draft-correa-wysiwys-consent-binding/) (individual submission, -00, 30 December 2026). It fixes the byte layout, carrier object, verification rule and vectors, and cites the earlier research on approval binding (Consent Integrity, SUDP, the Verifiable Action Card, Loopjacking, ASU, EBDP, I-HITL).
 
 ## The problem
 
@@ -14,7 +15,7 @@ Agent UI stacks let an AI agent render a surface, obtain a human's approval, and
 
 ## The primitive
 
-A small, additive, opt-in **consent binding**: at a user-activated action, derive a deterministic digest over the *resolved displayed surface* and the *action's resolved target*, carry it (optionally signed) with the human's decision, and have the verifier recompute the surface it intends to act on and **refuse on mismatch**. This is the "what you see is what you sign" (WYSIWYS) property from trusted-path and hardware-wallet security, applied to agent tool-calls.
+A small, additive, opt-in **consent binding**: at a user-activated action, derive a deterministic digest over the *resolved displayed surface* and the *action's resolved target*, carry it (optionally signed) with the human's decision, and have the verifier recompute the surface it intends to act on and **refuse on mismatch**. This is the "what you see is what you sign" (WYSIWYS) property from trusted-path and hardware-wallet security. Applying it to agent approvals is not new (see the prior work in the Internet-Draft); what this repository adds is an interoperable encoding with conformance vectors, so that one implementation's digest can be checked by another.
 
 ## How it maps across the stack
 
