@@ -7,7 +7,7 @@ License: CC-BY-4.0 · Author: **Cleiton Augusto Correa Bezerra** ([@cleitonaugus
 
 > 📄 **Full draft RFC:** [`wysiwys-consent-binding.md`](./wysiwys-consent-binding.md)
 > 🔖 **Citable, archived:** v0.4 [10.5281/zenodo.25792745](https://doi.org/10.5281/zenodo.25792745) · all versions [10.5281/zenodo.23933179](https://doi.org/10.5281/zenodo.23933179)
-> 🏛️ **IETF Internet-Draft:** [draft-correa-wysiwys-consent-binding](https://datatracker.ietf.org/doc/draft-correa-wysiwys-consent-binding/) (individual submission, -00, 30 December 2026). It fixes the byte layout, carrier object, verification rule and vectors, and cites the earlier research on approval binding (Consent Integrity, SUDP, the Verifiable Action Card, Loopjacking, ASU, EBDP, I-HITL).
+> 🏛️ **IETF Internet-Draft:** [draft-correa-wysiwys-consent-binding](https://datatracker.ietf.org/doc/draft-correa-wysiwys-consent-binding/) (individual submission, -01, 31 December 2026). It fixes the byte layout, carrier object, verification rule and vectors, and cites the earlier work on approval binding (Consent Integrity, SUDP, the Verifiable Action Card, Loopjacking, ASU, EBDP, I-HITL, and the display attestation of draft-schrock-ep-presentation-binding, which checks at approval time what this check covers at dispatch). New in -01: a signature the verifier cannot check against a key it trusts is refused, and each protocol mapping lists the fields it binds, the payee always included for payments. The byte layout and vectors are unchanged.
 
 ## The problem
 
